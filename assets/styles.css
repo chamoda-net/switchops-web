@@ -649,6 +649,7 @@ section.photo-band {
 }
 .page-hero .crumb { font-family: var(--ui); font-size: 12px; color: var(--text-faint); margin-bottom: 18px; }
 .page-hero .crumb a:hover { color: var(--accent-ink); }
+.page-hero .crumb a { display: inline-block; padding: 4px 0; }   /* larger tap target */
 .page-hero h1 { font-size: clamp(28px, 4.2vw, 44px); max-width: 780px; }
 .page-hero p.lead { font-family: var(--sans); font-size: 16.5px; max-width: 640px; }
 
@@ -688,7 +689,8 @@ footer.site { border-top: 1px solid var(--border); padding: 60px 0 30px; backgro
 .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr 1.25fr; gap: 36px; margin-bottom: 44px; }
 @media (max-width: 760px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
 .footer-grid h2 { font-size: 12px; color: var(--text-faint); text-transform: uppercase; letter-spacing: .09em; margin-bottom: 18px; font-family: var(--ui); font-weight: 500; }
-.footer-grid ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 11px; }
+.footer-grid ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 7px; }
+.footer-grid ul a { display: inline-block; padding: 2px 0; }   /* 24px+ tap targets on phones */
 .footer-grid ul a, .footer-grid ul li { color: var(--text-dim); font-size: 14px; font-family: var(--ui); }
 .footer-grid ul a:hover { color: var(--accent-ink); }
 .footer-bottom {

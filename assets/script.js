@@ -34,6 +34,7 @@ document.addEventListener('DOMContentLoaded', () => {
       // No motion wanted (or a very old browser): skip straight to done.
       finishBoot();
     } else {
+      // Kept short (about 0.85 s) so the page content shows quickly for visitors and search tools.
       // Boot sequence on the native Web Animations API: bar and ring fill in three
       // steps while the log lines appear, the mark pops, then the panel lifts away.
       const lines = preloader.querySelectorAll('.preloader-line');
@@ -45,19 +46,19 @@ document.addEventListener('DOMContentLoaded', () => {
       const EASE_IN_OUT = 'cubic-bezier(.455,.03,.515,.955)';
       const step = (el, from, to, delay, duration, easing) =>
         el && el.animate([from, to], { delay, duration, easing, fill: 'forwards' });
-      const steps = [[0, 0.35, 0, 250, EASE_OUT], [0.35, 0.72, 250, 320, EASE_IN_OUT], [0.72, 1, 570, 250, EASE_OUT]];
+      const steps = [[0, 0.35, 0, 130, EASE_OUT], [0.35, 0.72, 130, 170, EASE_IN_OUT], [0.72, 1, 300, 130, EASE_OUT]];
       steps.forEach(([a, b, delay, dur, ease], i) => {
         step(barFill, { transform: `scaleX(${a})` }, { transform: `scaleX(${b})` }, delay, dur, ease);
         step(ring, { strokeDashoffset: 208 - 208 * a }, { strokeDashoffset: 208 - 208 * b }, delay, dur, ease);
         setTimeout(() => lines[i] && lines[i].classList.add('show'), delay + dur);
       });
-      step(mark, { transform: 'scale(1)' }, { transform: 'scale(1.15)' }, 920, 110, EASE_OUT);
-      step(mark, { transform: 'scale(1.15)' }, { transform: 'scale(1)' }, 1030, 210, 'cubic-bezier(.34,1.56,.64,1)');
-      const exit = step(inner, { opacity: 1, transform: 'none' }, { opacity: 0, transform: 'translateY(-8px)' }, 1400, 250, 'cubic-bezier(.55,.085,.68,.53)');
+      step(mark, { transform: 'scale(1)' }, { transform: 'scale(1.15)' }, 470, 70, EASE_OUT);
+      step(mark, { transform: 'scale(1.15)' }, { transform: 'scale(1)' }, 540, 130, 'cubic-bezier(.34,1.56,.64,1)');
+      const exit = step(inner, { opacity: 1, transform: 'none' }, { opacity: 0, transform: 'translateY(-8px)' }, 700, 160, 'cubic-bezier(.55,.085,.68,.53)');
       if (exit) exit.onfinish = finishBoot;
 
       // Safety net: never let a stalled animation trap a visitor behind the loader.
-      setTimeout(() => { if (!preloader.classList.contains('done')) finishBoot(); }, 4000);
+      setTimeout(() => { if (!preloader.classList.contains('done')) finishBoot(); }, 2500);
     }
   }
 

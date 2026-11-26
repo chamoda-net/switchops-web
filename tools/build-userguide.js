@@ -60,7 +60,8 @@ function polish(html) {
       .replace(/\b((?:see )?section) (\d+)(?:\.(\d+))?\b/g, (m, w, a, b) => { const h = refHref(a, b); return h ? `<a class="g-ref" href="${h}">${m}</a>` : m; })
       .replace(/\(see (\d+)\.(\d+)\)/g, (m, a, b) => { const h = refHref(a, b); return h ? `(<a class="g-ref" href="${h}">see ${a}.${b}</a>)` : m; })
       .replace(/\s?\(Pro\)/g, ' <span class="g-pill">Pro</span>')
-      .replace(/✔/g, CHECK);
+      .replace(/✔/g, CHECK)
+      .replace(/\b([Oo]n-premise)\b(?!s)/g, '$1s');   // one spelling site-wide: "on-premises"
   }).join('');
 }
 const inline = (s) => polish(marked.parseInline(s));
@@ -262,6 +263,7 @@ ${top}
     <p class="lead">${polish(marked.parseInline(intro))}</p>
     <div class="legal-meta">
       <span><b>Version</b>${esc(version)}</span>
+      <span><b>Updated</b><time datetime="${TODAY}">${new Date(TODAY).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}</time></span>
       <span><b>Chapters</b>${docChapters.length}</span>
       <span><b>Supports</b>Cisco IOS, IOS-XE and Huawei VRP</span>
     </div>
