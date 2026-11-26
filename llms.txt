@@ -8,7 +8,8 @@
 
 ## Services
 
-- [Network and Infrastructure](https://switchops.tech/network-infrastructure): Enterprise networking (switches, routers, Wi-Fi, firewalls), structured cabling, CCTV, access control, PABX phones, public address, IPTV, smart classrooms, meeting and boardroom systems, auditorium sound and LED walls. Cisco and Huawei equipment. For shops, offices, schools, hotels, factories and homes.
+- [Network and Infrastructure](https://switchops.tech/network-infrastructure): Enterprise networking (switches, routers, Wi-Fi, firewalls), structured cabling, CCTV, access control, PABX phones, public address, IPTV, smart classrooms, meeting and boardroom systems, auditorium sound and LED walls. Brands include HPE Aruba, HPE Juniper, Cisco, Fortinet, Ubiquiti UniFi, TP-Link Omada and Ruijie. For shops, offices, schools, hotels, factories and homes.
+- [Software and Development](https://switchops.tech/ops): Custom web and business applications, built by engineers who understand the networks and servers they run on. Our main product is SwitchOps AI.
 - [Cloud Solutions](https://switchops.tech/cloud-solutions): Cloud hosting on Vultr, private networks (VPC) between servers, managed web hosting with domains, DNS, SSL and email records, cloud migration, and Microsoft Azure or AWS deployments on request. We also look after backups, uptime monitoring and security updates.
 
 ## SwitchOps AI
