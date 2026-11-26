@@ -1,0 +1,27 @@
+# SwitchOps Tech
+
+> SwitchOps Tech (Pvt) Ltd is an IT company in Colombo, Sri Lanka. One team designs, installs and supports networks, CCTV, phone, smart room and audio visual systems, cloud hosting, and software, including SwitchOps AI, a network management platform that runs on the customer's own server. We work with clients island-wide.
+
+- Office: No. 36, Byrde Place, Colombo 06, Sri Lanka
+- Email: contact@switchops.tech
+- Hours: Monday to Friday, 09:00 to 18:00 (Sri Lanka time)
+
+## Services
+
+- [Network and Infrastructure](https://switchops.tech/network-infrastructure): Enterprise networking (switches, routers, Wi-Fi, firewalls), structured cabling, CCTV, access control, PABX phones, public address, IPTV, smart classrooms, meeting and boardroom systems, auditorium sound and LED walls. Cisco and Huawei equipment. For shops, offices, schools, hotels, factories and homes.
+- [Cloud Solutions](https://switchops.tech/cloud-solutions): Cloud hosting on Vultr, private networks (VPC) between servers, managed web hosting with domains, DNS, SSL and email records, cloud migration, and Microsoft Azure or AWS deployments on request. We also look after backups, uptime monitoring and security updates.
+
+## SwitchOps AI
+
+- [SwitchOps AI](https://switchops.tech/ops): Network management software that finds the root cause of faults, warns about capacity problems 7 and 30 days ahead, and lets every configuration change be rolled back. Supports Cisco IOS and IOS-XE routers and switches and Huawei S-series switches. Runs on one Ubuntu Server 24.04 LTS machine. The Local AI edition works fully offline, so network data never leaves the site. The Cloud AI edition uses an AI provider the customer chooses. Licensed per device.
+- [SwitchOps AI User Guide](https://switchops.tech/ops/userguide): Full guide covering server requirements, installation, users and roles, device discovery, monitoring, AI incident analysis, configuration push, backups, licensing and troubleshooting.
+
+## Company
+
+- [About](https://switchops.tech/about): Who we are, how we work, and the sectors we serve.
+- [Contact](https://switchops.tech/contact): Ask for a quote, a site visit or a SwitchOps AI demo.
+
+## Optional
+
+- [Terms and Conditions](https://switchops.tech/terms): Website terms and the SwitchOps AI software licence.
+- [Privacy Policy](https://switchops.tech/privacy): How we collect and use personal data.

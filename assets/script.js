@@ -847,7 +847,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (choice === 'granted') loadAnalytics();
     else if (!choice) showBanner();
     // "Cookie settings" in the footer's Legal column lets visitors change their mind.
-    document.querySelectorAll('.footer-grid h4').forEach((h4) => {
+    document.querySelectorAll('.footer-grid h2').forEach((h4) => {
       if (h4.textContent.trim() !== 'Legal') return;
       const li = document.createElement('li');
       li.innerHTML = '<a href="#" data-cookie-settings>Cookie settings</a>';

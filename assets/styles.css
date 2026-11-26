@@ -483,7 +483,7 @@ html.menu-open { overflow: hidden; }
   border: 1px solid var(--border); width: 36px; height: 36px; border-radius: var(--radius);
   display: flex; align-items: center; justify-content: center; margin-bottom: 18px;
 }
-.step h4 { font-size: 15.5px; }
+.step h3 { font-size: 15.5px; }
 .step p { font-size: 14px; font-family: var(--sans); }
 
 /* -------------------- Inline YouTube video cards -------------------- */
@@ -580,7 +580,7 @@ html.menu-open { overflow: hidden; }
 .security-grid .security-cell:nth-last-child(-n+2) { border-bottom: none; }
 @media (max-width: 760px) { .security-cell { border-right: none !important; } .security-grid .security-cell:last-child { border-bottom: none; } }
 .security-cell .s-icon { width: 34px; height: 34px; border: 1px solid var(--border); border-radius: var(--radius); display: flex; align-items: center; justify-content: center; color: var(--accent-ink); margin-bottom: 24px; }
-.security-cell h4 { font-size: 15.5px; margin-bottom: 8px; }
+.security-cell h3 { font-size: 15.5px; margin-bottom: 8px; }
 .security-cell p { font-size: 14px; margin-bottom: 0; }
 
 /* -------------------- FAQ accordion -------------------- */
@@ -680,14 +680,14 @@ textarea { resize: vertical; min-height: 120px; }
   width: 40px; height: 40px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border);
   display: flex; align-items: center; justify-content: center; color: var(--accent-ink); flex-shrink: 0; font-family: var(--ui);
 }
-.contact-info .item h4 { font-size: 14px; margin-bottom: 3px; font-family: var(--ui); }
+.contact-info .item h2 { font-size: 14px; margin-bottom: 3px; font-family: var(--ui); }
 .contact-info .item p { font-size: 14px; margin: 0; }
 
 /* -------------------- Footer -------------------- */
 footer.site { border-top: 1px solid var(--border); padding: 60px 0 30px; background: var(--bg-alt); }
 .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr 1.25fr; gap: 36px; margin-bottom: 44px; }
 @media (max-width: 760px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
-.footer-grid h4 { font-size: 12px; color: var(--text-faint); text-transform: uppercase; letter-spacing: .09em; margin-bottom: 18px; font-family: var(--ui); font-weight: 500; }
+.footer-grid h2 { font-size: 12px; color: var(--text-faint); text-transform: uppercase; letter-spacing: .09em; margin-bottom: 18px; font-family: var(--ui); font-weight: 500; }
 .footer-grid ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 11px; }
 .footer-grid ul a, .footer-grid ul li { color: var(--text-dim); font-size: 14px; font-family: var(--ui); }
 .footer-grid ul a:hover { color: var(--accent-ink); }
@@ -1030,7 +1030,7 @@ section.trust { padding: 42px 0 48px; border-bottom: 1px solid var(--border); }
 .contact-info .item p a { color: inherit; transition: color .18s ease; }
 .contact-info .item p a:hover { color: var(--accent-ink); }
 .contact-info .item-social { padding-top: 6px; }
-.contact-info .item-social h4 { margin-bottom: 12px; }
+.contact-info .item-social h2 { margin-bottom: 12px; }
 .contact-info .socials { display: flex; gap: 10px; }
 .contact-info .socials a {
   color: var(--text-dim); width: 40px; height: 40px; border: 1px solid var(--border); border-radius: var(--radius);
@@ -1293,7 +1293,7 @@ body { font-size-adjust: 0.55; }
 
 /* Headlines (Russo One ships one weight; pin it so browsers never fake a bold). */
 h1, h2, h3, h4 { font-family: var(--display) !important; font-weight: 400 !important; letter-spacing: 0; font-size-adjust: none; }
-.footer-grid h4 { font-family: var(--ui) !important; font-weight: 700 !important; }   /* footer column labels are labels */
+.footer-grid h2 { font-family: var(--ui) !important; font-weight: 700 !important; }   /* footer column labels are labels */
 .logo { font-family: var(--display); font-weight: 400; font-size-adjust: none; }
 .logo .sub { font-family: var(--ui); font-weight: 700; font-size-adjust: 0.55; }
 .hero-stats div strong, .num-big, .video-card .num { font-family: var(--display); font-weight: 400; font-size-adjust: none; }

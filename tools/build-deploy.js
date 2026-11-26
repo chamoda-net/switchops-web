@@ -10,7 +10,7 @@ const SRC = path.join(__dirname, '..') + '/';
 const DIST = path.join(__dirname, 'dist') + '/';
 const ZIP = SRC + 'switchops-site-upload.zip';
 const PAGES = ['index.html', 'about.html', 'cloud-solutions.html', 'contact.html', 'network-infrastructure.html', 'ops.html', 'ops-userguide.html', 'terms.html', 'privacy.html', '404.html'];
-const FILES = [...PAGES, 'send.php', 'robots.txt', 'sitemap.xml', '.htaccess', 'favicon.ico', 'site.webmanifest'];
+const FILES = [...PAGES, 'send.php', 'robots.txt', 'llms.txt', 'sitemap.xml', '.htaccess', 'favicon.ico', 'site.webmanifest'];
 const MINIFY = ['assets/styles.css', 'assets/script.js', 'assets/vendors.js', 'assets/icons.js'];
 const SKIP = new Set(['img/logo.png']);  // unused legacy file
 
