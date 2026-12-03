@@ -1,6 +1,6 @@
 # switchops.tech
 
-Static website for SwitchOps Tech (Pvt) Ltd, hosted on Hostinger behind Cloudflare.
+Static website for SwitchOps Tech, hosted on Hostinger behind Cloudflare.
 
 ## Layout
 

@@ -73,6 +73,7 @@
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="stylesheet" href="assets/styles.css">
+<noscript><style>#preloader{display:none}.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
 <div id="preloader" aria-hidden="true">
@@ -92,7 +93,7 @@
     <div class="preloader-bar"><div class="preloader-bar-fill"></div></div>
   </div>
 </div>
-<script>if(sessionStorage.getItem("switchops-booted")){document.getElementById("preloader").className="done instant";}</script>
+<script>(function(){var p=document.getElementById("preloader");try{if(localStorage.getItem("switchops-booted")){p.className="done instant";return}}catch(e){p.className="done instant";return}setTimeout(function(){p.classList.add("done")},2000)})();</script>
 <canvas id="grain"></canvas>
 
 <header class="site">
@@ -133,9 +134,9 @@
     <div class="eyebrow">Legal · SwitchOps AI</div>
     <h1>Terms and Conditions <span class="dim2">of Use and Software Licence.</span></h1>
     <div class="legal-meta">
-      <span><b>Company</b>SwitchOps Tech (Pvt) Ltd</span>
-      <span><b>Effective date</b>1 November 2026</span>
-      <span><b>Version</b>1.0</span>
+      <span><b>Company</b>SwitchOps Tech</span>
+      <span><b>Effective date</b>3 December 2026</span>
+      <span><b>Version</b>1.1</span>
     </div>
     <nav class="legal-switch" aria-label="Legal documents">
       <a href="/terms" class="active" aria-current="page">Terms and Conditions</a>
@@ -183,7 +184,7 @@
       <div class="legal-callout" role="note"><p>PLEASE READ THESE TERMS CAREFULLY. BY ACCESSING switchops.tech, SUBMITTING ANY FORM, PLACING AN ORDER, OR INSTALLING, ACTIVATING OR USING THE SOFTWARE, YOU AGREE TO BE LEGALLY BOUND BY THESE TERMS. IF YOU DO NOT AGREE, DO NOT USE THE WEBSITE OR THE SOFTWARE.</p></div>
         <div class="legal-sec" id="t-1">
           <h2><span class="sec-num">01</span>Parties</h2>
-          <div class="clause" id="cl-1.1"><span class="cl-num">1.1</span><div class="cl-body"><p>These Terms are a binding agreement between SwitchOps Tech (Pvt) Ltd, a private limited company incorporated in the Democratic Socialist Republic of Sri Lanka under the Companies Act, No. 7 of 2007, with its registered office at No. 36, Byrde Place, Colombo 06 ("SwitchOps", "we", "us", "our"), and the person or entity that accesses the Website or purchases, installs or uses the Software ("Customer", "you", "your").</p></div></div>
+          <div class="clause" id="cl-1.1"><span class="cl-num">1.1</span><div class="cl-body"><p>These Terms are a binding agreement between SwitchOps Tech, of No. 36, Byrde Place, Colombo 06, Sri Lanka ("SwitchOps", "we", "us", "our"), and the person or entity that accesses the Website or purchases, installs or uses the Software ("Customer", "you", "your").</p></div></div>
           <div class="clause" id="cl-1.2"><span class="cl-num">1.2</span><div class="cl-body"><p>If you accept these Terms on behalf of a company, government institution, statutory body or other organisation, you represent and warrant that you are duly authorised to bind that organisation, and "you" refers to that organisation.</p></div></div>
         </div>
         <div class="legal-sec" id="t-2">
@@ -218,7 +219,7 @@
         </div>
         <div class="legal-sec" id="t-7">
           <h2><span class="sec-num">07</span>Intellectual property</h2>
-          <div class="clause" id="cl-7.1"><span class="cl-num">7.1</span><div class="cl-body"><p>The Software, the Website, documentation, designs, logos, the names "SwitchOps" and "SwitchOps AI", and all related copyright, trade marks, trade secrets and other intellectual property rights are and remain the exclusive property of SwitchOps Tech (Pvt) Ltd and are protected under the Intellectual Property Act, No. 36 of 2003 and international treaties to which Sri Lanka is a party.</p></div></div>
+          <div class="clause" id="cl-7.1"><span class="cl-num">7.1</span><div class="cl-body"><p>The Software, the Website, documentation, designs, logos, the names "SwitchOps" and "SwitchOps AI", and all related copyright, trade marks, trade secrets and other intellectual property rights are and remain the exclusive property of SwitchOps Tech and are protected under the Intellectual Property Act, No. 36 of 2003 and international treaties to which Sri Lanka is a party.</p></div></div>
           <div class="clause" id="cl-7.2"><span class="cl-num">7.2</span><div class="cl-body"><p>All rights not expressly granted to you are reserved by SwitchOps.</p></div></div>
           <div class="clause" id="cl-7.3"><span class="cl-num">7.3</span><div class="cl-body"><p>If you provide suggestions or feedback, you grant SwitchOps a perpetual, royalty-free, irrevocable right to use them without obligation to you.</p></div></div>
           <div class="clause" id="cl-7.4"><span class="cl-num">7.4</span><div class="cl-body"><p>Customer Data remains yours. SwitchOps claims no ownership of Customer Data.</p></div></div>
@@ -317,7 +318,7 @@
           <div class="clause" id="cl-21.6"><span class="cl-num">21.6</span><div class="cl-body"><p><strong>No waiver.</strong> Failure to enforce a right is not a waiver of it.</p></div></div>
           <div class="clause" id="cl-21.7"><span class="cl-num">21.7</span><div class="cl-body"><p><strong>Notices.</strong> Notices must be in writing and sent by registered post to the party's registered address or by email to <a href="mailto:contact@switchops.tech">contact@switchops.tech</a> (for SwitchOps) or the email address in your Order (for you). Email notices are deemed received on the next working day in Sri Lanka.</p></div></div>
           <div class="clause" id="cl-21.8"><span class="cl-num">21.8</span><div class="cl-body"><p><strong>Language.</strong> These Terms are made in English. Any translation into Sinhala or Tamil is for convenience, and the English version prevails.</p></div></div>
-          <div class="clause" id="cl-21.9"><span class="cl-num">21.9</span><div class="cl-body"><p><strong>Contact.</strong> SwitchOps Tech (Pvt) Ltd, No. 36, Byrde Place, Colombo 06, Sri Lanka · <a href="mailto:contact@switchops.tech">contact@switchops.tech</a></p></div></div>
+          <div class="clause" id="cl-21.9"><span class="cl-num">21.9</span><div class="cl-body"><p><strong>Contact.</strong> SwitchOps Tech, No. 36, Byrde Place, Colombo 06, Sri Lanka · <a href="mailto:contact@switchops.tech">contact@switchops.tech</a></p></div></div>
         </div>
       <div class="doc-end">
         <p>Questions about this document? Email <a href="mailto:contact@switchops.tech">contact@switchops.tech</a></p>
@@ -367,7 +368,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 SwitchOps Tech (Pvt) Ltd. All rights reserved.</span>
+      <span>© 2026 SwitchOps Tech. All rights reserved.</span>
       <div class="socials">
         <a href="https://www.linkedin.com/company/switchops-tech/" class="s-linkedin" target="_blank" rel="noopener me" aria-label="SwitchOps Tech on LinkedIn"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg></a>
         <a href="https://www.facebook.com/switchops.tech/" class="s-facebook" target="_blank" rel="noopener me" aria-label="SwitchOps Tech on Facebook"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/></svg></a>

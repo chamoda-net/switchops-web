@@ -1,6 +1,6 @@
 # SwitchOps Tech
 
-> SwitchOps Tech (Pvt) Ltd is an IT company in Colombo, Sri Lanka. One team designs, installs and supports networks, CCTV, phone, smart room and audio visual systems, cloud hosting, and software, including SwitchOps AI, a network management platform that runs on the customer's own server. We work with clients island-wide.
+> SwitchOps Tech is an IT company in Colombo, Sri Lanka. One team designs, installs and supports networks, CCTV, phone, smart room and audio visual systems, cloud hosting, and software, including SwitchOps AI, a network management platform that runs on the customer's own server. We work with clients island-wide.
 
 - Office: No. 36, Byrde Place, Colombo 06, Sri Lanka
 - Email: contact@switchops.tech

@@ -73,6 +73,7 @@
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="stylesheet" href="assets/styles.css">
+<noscript><style>#preloader{display:none}.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
 <div id="preloader" aria-hidden="true">
@@ -92,7 +93,7 @@
     <div class="preloader-bar"><div class="preloader-bar-fill"></div></div>
   </div>
 </div>
-<script>if(sessionStorage.getItem("switchops-booted")){document.getElementById("preloader").className="done instant";}</script>
+<script>(function(){var p=document.getElementById("preloader");try{if(localStorage.getItem("switchops-booted")){p.className="done instant";return}}catch(e){p.className="done instant";return}setTimeout(function(){p.classList.add("done")},2000)})();</script>
 <canvas id="grain"></canvas>
 
 <header class="site">
@@ -133,9 +134,9 @@
     <div class="eyebrow">Legal · SwitchOps AI</div>
     <h1>Privacy Policy.</h1>
     <div class="legal-meta">
-      <span><b>Company</b>SwitchOps Tech (Pvt) Ltd</span>
-      <span><b>Effective date</b>1 November 2026</span>
-      <span><b>Version</b>1.0</span>
+      <span><b>Company</b>SwitchOps Tech</span>
+      <span><b>Effective date</b>3 December 2026</span>
+      <span><b>Version</b>1.1</span>
     </div>
     <nav class="legal-switch" aria-label="Legal documents">
       <a href="/terms">Terms and Conditions</a>
@@ -176,10 +177,10 @@
     </aside>
 
     <article class="legal-doc">
-      <p class="legal-intro">This Privacy Policy explains how SwitchOps Tech (Pvt) Ltd collects, uses, shares and protects personal data when you visit switchops.tech, contact us, request a quotation or trial, purchase a licence, or receive support. It is issued in accordance with the Personal Data Protection Act, No. 9 of 2022, as amended by the Personal Data Protection (Amendment) Act, No. 22 of 2025 ("PDPA"), and other applicable laws of Sri Lanka. We apply the standards in this Policy now, including to provisions of the PDPA whose operation date is yet to be appointed.</p>
+      <p class="legal-intro">This Privacy Policy explains how SwitchOps Tech collects, uses, shares and protects personal data when you visit switchops.tech, contact us, request a quotation or trial, purchase a licence, or receive support. It is issued in accordance with the Personal Data Protection Act, No. 9 of 2022, as amended by the Personal Data Protection (Amendment) Act, No. 22 of 2025 ("PDPA"), and other applicable laws of Sri Lanka. We apply the standards in this Policy now, including to provisions of the PDPA whose operation date is yet to be appointed.</p>
         <div class="legal-sec" id="p-1">
           <h2><span class="sec-num">01</span>Who we are (Controller)</h2>
-          <div class="clause" id="cl-1.1"><span class="cl-num">1.1</span><div class="cl-body"><p>The controller of your personal data is SwitchOps Tech (Pvt) Ltd, No. 36, Byrde Place, Colombo 06, Sri Lanka. Email: <a href="mailto:contact@switchops.tech">contact@switchops.tech</a>.</p></div></div>
+          <div class="clause" id="cl-1.1"><span class="cl-num">1.1</span><div class="cl-body"><p>The controller of your personal data is SwitchOps Tech, No. 36, Byrde Place, Colombo 06, Sri Lanka. Email: <a href="mailto:contact@switchops.tech">contact@switchops.tech</a>.</p></div></div>
           <div class="clause" id="cl-1.2"><span class="cl-num">1.2</span><div class="cl-body"><p>Data protection enquiries are handled by our data protection team, reachable at <a href="mailto:contact@switchops.tech">contact@switchops.tech</a> with the subject line "Data Protection".</p></div></div>
         </div>
         <div class="legal-sec" id="p-2">
@@ -256,7 +257,7 @@
         </div>
         <div class="legal-sec" id="p-17">
           <h2><span class="sec-num">17</span>Contact us</h2>
-          <address class="legal-address">SwitchOps Tech (Pvt) Ltd<br>Attn: Data Protection<br>No. 36, Byrde Place, Colombo 06, Sri Lanka<br><a href="mailto:contact@switchops.tech">contact@switchops.tech</a></address>
+          <address class="legal-address">SwitchOps Tech<br>Attn: Data Protection<br>No. 36, Byrde Place, Colombo 06, Sri Lanka<br><a href="mailto:contact@switchops.tech">contact@switchops.tech</a></address>
         </div>
       <div class="doc-end">
         <p>Questions about this document? Email <a href="mailto:contact@switchops.tech">contact@switchops.tech</a></p>
@@ -306,7 +307,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 SwitchOps Tech (Pvt) Ltd. All rights reserved.</span>
+      <span>© 2026 SwitchOps Tech. All rights reserved.</span>
       <div class="socials">
         <a href="https://www.linkedin.com/company/switchops-tech/" class="s-linkedin" target="_blank" rel="noopener me" aria-label="SwitchOps Tech on LinkedIn"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg></a>
         <a href="https://www.facebook.com/switchops.tech/" class="s-facebook" target="_blank" rel="noopener me" aria-label="SwitchOps Tech on Facebook"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/></svg></a>

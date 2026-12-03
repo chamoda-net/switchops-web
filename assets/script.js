@@ -4,8 +4,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // ---------------------------------------------------------------------
-  // Preloader ("system boot"): plays once per browser session, on the
-  // visitor's very first page. The inline script in <head> already hides
+  // Preloader ("system boot"): plays once per browser, on the visitor's
+  // very first page. The inline script in <head> already hides
   // it instantly on every page after that, so by the time we get here on a
   // repeat view there's nothing left to animate — we just no-op.
   // ---------------------------------------------------------------------
@@ -24,7 +24,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (!preloader || preloader.classList.contains('done')) markReady();
   if (preloader && !preloader.classList.contains('done')) {
     const finishBoot = () => {
-      sessionStorage.setItem('switchops-booted', '1');
+      try { localStorage.setItem('switchops-booted', '1'); } catch (e) { /* storage blocked */ }
       preloader.classList.add('done');
       markReady();
       setTimeout(() => preloader.remove(), 600);
@@ -34,7 +34,7 @@ document.addEventListener('DOMContentLoaded', () => {
       // No motion wanted (or a very old browser): skip straight to done.
       finishBoot();
     } else {
-      // Kept short (about 0.85 s) so the page content shows quickly for visitors and search tools.
+      // Kept to about 0.8 s so the page content shows quickly for visitors and search tools.
       // Boot sequence on the native Web Animations API: bar and ring fill in three
       // steps while the log lines appear, the mark pops, then the panel lifts away.
       const lines = preloader.querySelectorAll('.preloader-line');
@@ -46,19 +46,19 @@ document.addEventListener('DOMContentLoaded', () => {
       const EASE_IN_OUT = 'cubic-bezier(.455,.03,.515,.955)';
       const step = (el, from, to, delay, duration, easing) =>
         el && el.animate([from, to], { delay, duration, easing, fill: 'forwards' });
-      const steps = [[0, 0.35, 0, 130, EASE_OUT], [0.35, 0.72, 130, 170, EASE_IN_OUT], [0.72, 1, 300, 130, EASE_OUT]];
+      const steps = [[0, 0.35, 0, 120, EASE_OUT], [0.35, 0.72, 120, 150, EASE_IN_OUT], [0.72, 1, 270, 120, EASE_OUT]];
       steps.forEach(([a, b, delay, dur, ease], i) => {
         step(barFill, { transform: `scaleX(${a})` }, { transform: `scaleX(${b})` }, delay, dur, ease);
         step(ring, { strokeDashoffset: 208 - 208 * a }, { strokeDashoffset: 208 - 208 * b }, delay, dur, ease);
         setTimeout(() => lines[i] && lines[i].classList.add('show'), delay + dur);
       });
-      step(mark, { transform: 'scale(1)' }, { transform: 'scale(1.15)' }, 470, 70, EASE_OUT);
-      step(mark, { transform: 'scale(1.15)' }, { transform: 'scale(1)' }, 540, 130, 'cubic-bezier(.34,1.56,.64,1)');
-      const exit = step(inner, { opacity: 1, transform: 'none' }, { opacity: 0, transform: 'translateY(-8px)' }, 700, 160, 'cubic-bezier(.55,.085,.68,.53)');
+      step(mark, { transform: 'scale(1)' }, { transform: 'scale(1.15)' }, 420, 60, EASE_OUT);
+      step(mark, { transform: 'scale(1.15)' }, { transform: 'scale(1)' }, 480, 120, 'cubic-bezier(.34,1.56,.64,1)');
+      const exit = step(inner, { opacity: 1, transform: 'none' }, { opacity: 0, transform: 'translateY(-8px)' }, 640, 150, 'cubic-bezier(.55,.085,.68,.53)');
       if (exit) exit.onfinish = finishBoot;
 
       // Safety net: never let a stalled animation trap a visitor behind the loader.
-      setTimeout(() => { if (!preloader.classList.contains('done')) finishBoot(); }, 2500);
+      setTimeout(() => { if (!preloader.classList.contains('done')) finishBoot(); }, 1500);
     }
   }
 
@@ -434,84 +434,6 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     } else {
       whenReady(start);
-    }
-  }
-
-  // EduZone hub (homepage Education): entrance once, then packets
-  // stream and the tagline types through who it's for, only while on screen.
-  const ez = document.querySelector('[data-ez-hub]');
-  if (ez) {
-    const svg = ez.querySelector('svg');
-    const word = ez.querySelector('.ez-word');
-    const WORDS = ['Grade 5, O/L and A/L students.', 'working professionals.', 'teachers and institutes.', 'everyone willing to learn.'];
-    const FINAL = WORDS[WORDS.length - 1];
-    let running = false;
-    let cycle = 0;
-    let timers = [];
-    const later = (fn, ms) => timers.push(setTimeout(fn, ms));
-
-    const typeWord = (id, w) => {
-      const text = WORDS[w];
-      const last = w === WORDS.length - 1;
-      let n = 0;
-      const type = () => {
-        if (id !== cycle) return;
-        word.textContent = text.slice(0, ++n);
-        if (n < text.length) later(type, 55);
-        else later(erase, last ? 3800 : 1500);
-      };
-      const erase = () => {
-        if (id !== cycle) return;
-        word.textContent = text.slice(0, --n);
-        if (n > 0) later(erase, 26);
-        else later(() => typeWord(id, (w + 1) % WORDS.length), 260);
-      };
-      type();
-    };
-
-    const start = () => {
-      if (running || document.hidden) return;
-      running = true;
-      if (svg.unpauseAnimations) svg.unpauseAnimations();
-      const id = ++cycle;
-      // The final phrase is already showing, so hold it, then erase into the loop.
-      let n = word.textContent.length;
-      const erase = () => {
-        if (id !== cycle) return;
-        word.textContent = FINAL.slice(0, --n);
-        if (n > 0) later(erase, 26);
-        else later(() => typeWord(id, 0), 260);
-      };
-      later(erase, 2600);
-    };
-    const stop = () => {
-      if (!running) return;
-      running = false;
-      cycle++;
-      timers.forEach(clearTimeout);
-      timers = [];
-      if (svg.pauseAnimations) svg.pauseAnimations();
-      word.textContent = FINAL;
-    };
-
-    if (reduceMotion) {
-      if (svg.pauseAnimations) svg.pauseAnimations();
-    } else {
-      ez.classList.add('ez-armed');
-      if (svg.pauseAnimations) svg.pauseAnimations();
-      onceVisible(ez, () => whenReady(() => ez.classList.add('is-in')));
-      if ('IntersectionObserver' in window) {
-        new IntersectionObserver((entries) => {
-          entries.forEach((e) => (e.isIntersecting ? whenReady(start) : stop()));
-        }, { threshold: 0.25 }).observe(ez);
-        document.addEventListener('visibilitychange', () => {
-          if (document.hidden) stop();
-          else if (ez.getBoundingClientRect().top < window.innerHeight) whenReady(start);
-        });
-      } else {
-        ez.classList.add('is-in');
-        whenReady(start);
-      }
     }
   }
 

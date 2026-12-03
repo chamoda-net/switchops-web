@@ -28,7 +28,7 @@ const FROM_EMAIL     = 'contact@switchops.tech';
 const FROM_NAME      = 'SwitchOps Tech Website';
 const MAX_PER_HOUR   = 5;     // submissions allowed per visitor IP per hour
 const MIN_FILL_SECS  = 3;     // faster than this is treated as a bot
-const LEGAL_VERSION  = '1.0'; // Terms and Conditions + Privacy Policy version shown on the site
+const LEGAL_VERSION  = '1.1'; // Terms and Conditions + Privacy Policy version shown on the site
 const INTERESTS      = [
     'Network & Infrastructure',
     'Cloud Solutions',
