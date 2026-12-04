@@ -47,13 +47,13 @@ window.SWITCHOPS_VENDORS = [
 
   // ── Cloud Solutions ────────────────────────────────────────────────────────
   { name: 'Vultr', logo: 'vultr.svg', kind: 'mark', group: 'cloud',
-    status: 'deploys', caption: 'Primary hosting platform', partnerWording: 'Vultr Partner' },
+    status: 'deploys', caption: 'Our main cloud hosting platform', partnerWording: 'Vultr Partner' },
   { name: 'Cloudflare', logo: 'cloudflare.svg', kind: 'mark', group: 'cloud',
-    status: 'deploys', caption: 'DNS, CDN & email routing', partnerWording: 'Cloudflare Partner' },
+    status: 'deploys', caption: 'DNS, website speed and protection', partnerWording: 'Cloudflare Partner' },
   { name: 'Microsoft Azure', logo: 'microsoftazure.svg', kind: 'mark', group: 'cloud',
-    status: 'deploys', caption: 'On request', partnerWording: 'Member, Microsoft AI Cloud Partner Program' },
+    status: 'planned', caption: 'On request', partnerWording: 'Member, Microsoft AI Cloud Partner Program' },
   { name: 'AWS', logo: 'amazonwebservices.svg', kind: 'wordmark', group: 'cloud',
-    status: 'deploys', caption: 'On request', partnerWording: 'AWS Partner' },
+    status: 'deploys', caption: 'Available on request', partnerWording: 'AWS Partner' },
   { name: 'Proxmox', logo: 'proxmox.svg', kind: 'mark', group: 'cloud',
     status: 'planned', caption: 'Bare-metal virtualization', partnerWording: 'Proxmox Reseller' },
 

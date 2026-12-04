@@ -1,0 +1,13 @@
+{
+  "note": "Photos on /cloud-solutions. Source: https://www.pexels.com/photo/<id>/ (Pexels licence, free for commercial use). Used as illustrations, not as photos of SwitchOps Tech projects.",
+  "photos": {
+    "svc-servers": 17489160,
+    "svc-remote": 7245797,
+    "svc-website": 7857496,
+    "svc-email": 7439136,
+    "need-slow-site": 7793987,
+    "need-no-hardware": 5922402,
+    "need-home-access": 4226140,
+    "need-office-cloud": 37605910
+  }
+}
